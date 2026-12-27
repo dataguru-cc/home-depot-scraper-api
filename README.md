@@ -45,7 +45,7 @@ Get maximum detailed product data from a HomeDepot.com product URL using deep Ap
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/homedepot/products/details`
 - Price: $0.0022 per successful request ($2.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/homedepot-product-details/
 - Documentation: https://dataguru.cc/documentation/homedepot-product-details/
 
@@ -232,7 +232,7 @@ Search HomeDepot.com by keyword and get matching products with prices, ratings, 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/homedepot/products/search`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/homedepot-product-search/
 - Documentation: https://dataguru.cc/documentation/homedepot-product-search/
 
